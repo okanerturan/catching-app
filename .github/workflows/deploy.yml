@@ -45,7 +45,7 @@ jobs:
           install -d -m 700 ~/.ssh
           printf '%s\n' "$SSH_PRIVATE_KEY" > ~/.ssh/id_ed25519
           chmod 600 ~/.ssh/id_ed25519
-          echo "178.104.118.172 ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIH2UC1CIQxvshnt82l/eHtX5jp9+v4JdnQXaQnslLiSi" > ~/.ssh/known_hosts
+          echo "2.28.29.49 ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIH2UC1CIQxvshnt82l/eHtX5jp9+v4JdnQXaQnslLiSi" > ~/.ssh/known_hosts
 
       # .kamal/secrets reads these files, as it does on a laptop.
       - name: Write secrets
