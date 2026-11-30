@@ -2,7 +2,7 @@
 
 ## Hosting
 
-- **Host:** `hub`, 178.104.118.172 (Hetzner, nbg1, Ubuntu 24.04), shared with other apps under the plan in
+- **Host:** `hub`, 2.28.29.49 (Hetzner, fsn1, Ubuntu 24.04), shared with other apps under the plan in
   `~/code/backlog/hetzner-consolidation.md`. Moved there from its own server on 2026-10-15.
 - **DNS:** Cloudflare, DNS only. `catching.app` A → hub; `www` CNAME → apex. The app redirects `www` to the apex.
 - **Routing:** kamal-proxy on hub owns 80/443 for every app and routes `catching.app` and `www.catching.app` here.
@@ -29,7 +29,7 @@ Restore a dump (stops the app for the length of the restore):
 ```bash
 export KAMAL_REGISTRY_PASSWORD=$(gh auth token)
 bin/kamal app stop
-ssh root@178.104.118.172 'docker exec catching-app-db dropdb -U catching_app --force catching_app_production &&
+ssh root@2.28.29.49 'docker exec catching-app-db dropdb -U catching_app --force catching_app_production &&
   docker exec catching-app-db createdb -U catching_app catching_app_production &&
   docker exec -i catching-app-db pg_restore -U catching_app -d catching_app_production --no-owner' < catching_app_YYYY-MM-DD.dump
 bin/kamal app boot

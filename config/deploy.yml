@@ -14,7 +14,7 @@ image: okanerturan/catching-app
 servers:
   web:
     hosts:
-      - 178.104.118.172
+      - 2.28.29.49
     options:
       memory: 1g
       cpus: 1
@@ -65,7 +65,7 @@ aliases:
 accessories:
   db:
     image: postgres:17
-    host: 178.104.118.172
+    host: 2.28.29.49
     network: catching-app-private
     options:
       memory: 512m
