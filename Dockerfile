@@ -4,8 +4,8 @@
 ARG RUBY_VERSION=4.0.5
 ARG NODE_VERSION=24.18.0
 
-FROM docker.io/library/node:${NODE_VERSION}-bookworm-slim AS node
-FROM docker.io/library/ruby:${RUBY_VERSION}-slim-bookworm AS base
+FROM docker.io/library/node:${NODE_VERSION}-trixie-slim AS node
+FROM docker.io/library/ruby:${RUBY_VERSION}-slim-trixie AS base
 
 WORKDIR /rails
 
