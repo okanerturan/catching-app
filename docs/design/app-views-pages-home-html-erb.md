@@ -21,6 +21,6 @@ STORY: the visitor sees the same second ticking in five cities, drags the shared
 
 FIRST VIEWPORT: full-width row of five live clocks (visitor's zone first), each above its enamel city plate reading city and local time; beneath, the tagline as the headline at display scale, one sentence of offer, the Plan a meeting plate button and a quiet "Lost your organizer link?" text link. Signature interaction: a draggable time ruler under the clocks that moves all five together and shows the hours everyone is awake in yellow #FFC65A.
 
-FORM: Newsroom Clock Wall, candidate 1 of my ordered list (IMPECCABLE'S PICK), chosen by the user over the assigned World-Time Dial; seed key 080a80c0.
+FORM: Newsroom Clock Wall, candidate 1 of my ordered list, chosen by the user over the assigned World-Time Dial; seed key 080a80c0.
 
 FINISH: unreviewed and undocumented is unfinished; this build ends with the finish review, the verdict, DESIGN.md, and every shipping raster carrying its provenance.
